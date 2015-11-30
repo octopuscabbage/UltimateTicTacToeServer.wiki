@@ -19,3 +19,5 @@ This Wiki contains a list of questions that cover basic to intermediate knowledg
 1. Give an example of type inference.
 1. What are curried functions? Give an example of how curried functions make programming easier or more capable.
 1. [Important???] What are monads? Give an example of how monads make programming easier or more capable.
+1. Describe some alternatives to iteration.
+1. What is function composition and how may it be used?
